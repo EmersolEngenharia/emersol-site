@@ -192,7 +192,7 @@ Acesse: `http://localhost:5173`
 npm run build
 ```
 
-O site está pronto para ser publicado via Lovable ou qualquer outro serviço de hospedagem!
+O site está pronto para ser publicado no VPS (Plesk)!
 
 ---
 
