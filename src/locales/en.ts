@@ -101,6 +101,8 @@ export default {
   'charging.subtitle': 'Fast charging for your electric car in Itumbiara and Caldas Novas.',
   'charging.open24h': 'Open 24 hours',
   'charging.directions': 'Get directions',
+  'charging.slow.title': 'Slow charging: 22 kW, 2 charging points',
+  'charging.slow.text': 'Also suitable for hybrid cars without a fast-charging port. Activated through the Tupi app.',
   'charging.vip.title': 'Comfort while your car charges',
   'charging.vip.text': 'At the Emersol headquarters, drivers have an exclusive VIP lounge to relax in while charging.',
   'charging.amenity.vip': 'VIP lounge for drivers',
@@ -110,7 +112,7 @@ export default {
   'charging.amenity.store': 'Convenience store',
   'charging.amenity.restaurant': 'Restaurant',
   'charging.amenity.wifi': 'Wi-Fi',
-  'charging.app': 'Charging is activated through the NuCharge app, available for iPhone and Android.',
+  'charging.app': 'Fast charging is activated through the NuCharge app, available for iPhone and Android.',
 
   // Technology Section
   'technology.title': 'Technology, Automation',

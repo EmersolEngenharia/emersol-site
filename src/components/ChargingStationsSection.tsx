@@ -1,4 +1,4 @@
-import { AirVent, Toilet, Clock, Coffee, Droplets, MapPin, Navigation, Plug, Sofa, Store, Utensils, Wifi, Zap } from 'lucide-react';
+import { AirVent, BatteryCharging, Toilet, Clock, Coffee, Droplets, MapPin, Navigation, Plug, Sofa, Store, Utensils, Wifi, Zap } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/contexts/LanguageContext';
@@ -26,6 +26,7 @@ const headquarters: Station = {
   power: '80 kW',
   connectors: '2 × CCS2',
   coordinates: '-18.4262797,-49.2277195',
+  open24h: true,
   amenities: [
     { icon: Sofa, labelKey: 'charging.amenity.vip' },
     { icon: AirVent, labelKey: 'charging.amenity.air' },
@@ -117,6 +118,13 @@ const ChargingStationsSection = () => {
           className="grid lg:grid-cols-2 gap-8 lg:gap-12 bg-accent/5 border border-accent/30 rounded-3xl p-8 md:p-10 mb-5">
           <div className="flex flex-col">
             <StationInfo station={headquarters} />
+            <div className="flex items-start gap-3 mt-6 bg-card border border-border/60 rounded-2xl px-5 py-4">
+              <BatteryCharging className="h-5 w-5 mt-0.5 shrink-0 text-accent" strokeWidth={1.5} />
+              <div>
+                <h4 className="font-semibold text-sm text-foreground mb-1">{t('charging.slow.title')}</h4>
+                <p className="text-sm text-muted-foreground font-light leading-relaxed">{t('charging.slow.text')}</p>
+              </div>
+            </div>
             <div className="mt-8 flex"><DirectionsLink station={headquarters} /></div>
           </div>
           <div>

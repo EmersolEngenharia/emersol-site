@@ -101,6 +101,8 @@ export default {
   'charging.subtitle': 'Recarga rápida para o seu carro elétrico em Itumbiara e Caldas Novas.',
   'charging.open24h': 'Aberto 24h',
   'charging.directions': 'Como chegar',
+  'charging.slow.title': 'Carga lenta: 22 kW, 2 pontos',
+  'charging.slow.text': 'Também para carros híbridos que não têm entrada de carga rápida. Recarga pelo aplicativo Tupi.',
   'charging.vip.title': 'Conforto enquanto seu carro recarrega',
   'charging.vip.text': 'Na sede da Emersol, os motoristas têm uma sala VIP exclusiva para descansar durante a recarga.',
   'charging.amenity.vip': 'Sala VIP para motoristas',
@@ -110,7 +112,7 @@ export default {
   'charging.amenity.store': 'Loja de conveniência',
   'charging.amenity.restaurant': 'Restaurante',
   'charging.amenity.wifi': 'Wi-Fi',
-  'charging.app': 'Recarga liberada pelo aplicativo NuCharge, disponível para iPhone e Android.',
+  'charging.app': 'Recarga rápida liberada pelo aplicativo NuCharge, disponível para iPhone e Android.',
 
   // Technology Section
   'technology.title': 'Tecnologia, Automação',
