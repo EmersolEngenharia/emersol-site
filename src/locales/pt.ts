@@ -2,6 +2,7 @@ export default {
   // Header
   'nav.home': 'Início',
   'nav.solutions': 'Soluções',
+  'nav.charging': 'Eletropostos',
   'nav.about': 'Sobre',
   'nav.contact': 'Contato',
   'nav.webmail': 'Webmail',
@@ -94,6 +95,25 @@ export default {
   'mobility.network': 'Estruturador de Rede',
   'mobility.network.desc': 'Não apenas fornecedor, mas arquiteto da rede elétrica do futuro',
 
+  // Charging Stations Section
+  'charging.label': 'Recarga para veículos elétricos',
+  'charging.title': 'Nossos Eletropostos',
+  'charging.subtitle': 'Recarga rápida para o seu carro elétrico em Itumbiara e Caldas Novas.',
+  'charging.open24h': 'Aberto 24h',
+  'charging.directions': 'Como chegar',
+  'charging.slow.title': 'Carga lenta: 22 kW, 2 pontos',
+  'charging.slow.text': 'Também para carros híbridos que não têm entrada de carga rápida. Recarga pelo aplicativo Tupi.',
+  'charging.vip.title': 'Conforto enquanto seu carro recarrega',
+  'charging.vip.text': 'Na sede da Emersol, os motoristas têm uma sala VIP exclusiva para descansar durante a recarga.',
+  'charging.amenity.vip': 'Sala VIP para motoristas',
+  'charging.amenity.air': 'Ar-condicionado',
+  'charging.amenity.restroom': 'Banheiro',
+  'charging.amenity.water': 'Água',
+  'charging.amenity.store': 'Loja de conveniência',
+  'charging.amenity.restaurant': 'Restaurante',
+  'charging.amenity.wifi': 'Wi-Fi',
+  'charging.app': 'Recarga rápida liberada pelo aplicativo NuCharge, disponível para iPhone e Android.',
+
   // Technology Section
   'technology.title': 'Tecnologia, Automação',
   'technology.title.systems': 'e Sistemas',
@@ -132,6 +152,7 @@ export default {
   'about.title.pioneering': 'Pioneirismo',
   'about.title.and': 'e',
   'about.title.trust': 'Confiança',
+  'about.heading': 'Sobre a Emersol',
   'about.paragraph1': 'A Emersol nasceu da visão de que a energia do futuro deveria ser acessível, inteligente e sustentável. Com 25 anos de expertise em Engenharia Elétrica, nos tornamos pioneiros na região em energia solar fotovoltaica há mais de 10 anos.',
   'about.paragraph2': 'Somos uma empresa que pratica o que vendemos: produzimos nossa própria energia através de sistemas fotovoltaicos. Nossa jornada começou quando poucos acreditavam no potencial da energia solar no Brasil. Hoje, com mais de 3.000 clientes atendidos, somos referência em soluções que vão desde sistemas residenciais até grandes complexos industriais.',
   'about.paragraph3': 'O que nos diferencia é nossa capacidade de combinar a tradição da engenharia elétrica com as mais avançadas tecnologias, incluindo Inteligência Artificial para análise de desempenho, garantindo projetos mais eficientes, seguros e rentáveis.',
@@ -143,6 +164,43 @@ export default {
   'about.mission.title': 'Nossa Missão',
   'about.mission.text': 'Democratizar o acesso à energia limpa e inteligente, transformando cada cliente em um produtor de energia sustentável, contribuindo para um futuro mais verde e economicamente viável, enquanto apoiamos o desenvolvimento social através de eventos esportivos e culturais.',
   'about.certification': 'Empresa totalmente legalizada com Engenheiro próprio e com Registro no CREA',
+
+  // CTA Banner
+  'cta.title': 'Pronto para economizar com energia solar?',
+  'cta.subtitle': 'Solicite um orçamento gratuito e sem compromisso.',
+  'cta.button': 'Solicitar Orçamento',
+
+  // Partners Section
+  'partners.label': 'Parceiros',
+  'partners.title': 'Trabalhamos com as melhores marcas',
+  'partners.tech': 'Fabricantes & Tecnologia',
+  'partners.financial': 'Parceiros Financeiros',
+  'partners.credit.card': 'Cartão Crédito',
+
+  // FAQ Section
+  'faq.label': 'Dúvidas Frequentes',
+  'faq.title': 'Perguntas & Respostas',
+  'faq.q1': 'Quanto custa instalar energia solar?',
+  'faq.a1': 'O investimento varia conforme o consumo e o tipo de instalação. Um sistema residencial típico custa entre R$ 10.000 e R$ 35.000, com retorno do investimento em 2 a 5 anos. Obviamente existem casos abaixo de R$ 10.000,00 e também casos em que o sistema supera os R$ 35.000,00 Oferecemos financiamento facilitado com nossos parceiros financeiros.',
+  'faq.q2': 'Quanto posso economizar na conta de luz?',
+  'faq.a2': 'A economia pode chegar a até 95% da conta de energia elétrica. O valor exato depende do dimensionamento do sistema, da irradiação solar da região e do seu padrão de consumo.',
+  'faq.q3': 'Qual a vida útil dos painéis solares?',
+  'faq.a3': 'Os painéis fotovoltaicos possuem vida útil superior a 25 anos, com garantia de performance de 80% após esse período. Os inversores duram em média de 10 a 15 anos, e oferecemos serviços de manutenção e substituição.',
+  'faq.q4': 'O sistema funciona em dias nublados ou chuvosos?',
+  'faq.a4': 'Sim! Embora a geração seja menor em dias nublados, o sistema continua produzindo energia. Além disso, os créditos de energia gerados nos dias ensolarados compensam os períodos de menor produção.',
+  'faq.q5': 'Preciso de autorização da concessionária?',
+  'faq.a5': 'Sim. A Emersol cuida de todo o processo burocrático junto à concessionária local, incluindo o projeto técnico, solicitação de acesso e homologação do sistema.',
+  'faq.q6': 'Como funciona o financiamento?',
+  'faq.a6': 'Trabalhamos com diversas instituições financeiras como Santander, BV Financeira, SICOOB, Banco do Brasil, CAIXA, Bradesco e Solfácil. As condições incluem parcelamento em até 120 meses, com parcelas que podem ser menores que a própria conta de luz.',
+  'faq.q7': 'Qual manutenção o sistema exige?',
+  'faq.a7': 'A manutenção é simples: limpeza periódica dos painéis (a cada 6-12 meses) e inspeção do sistema elétrico. A Emersol oferece planos de manutenção preventiva e monitoramento remoto 24h para garantir o máximo desempenho.',
+  'faq.q8': 'A Emersol atende minha região?',
+  'faq.a8': 'Atendemos todo o estado de Goiás e regiões próximas de Uberlândia/MG, com unidades em Itumbiara e Caldas Novas. Entre em contato para verificar a disponibilidade na sua localidade.',
+
+  // Google Review Section
+  'review.title': 'Avalie-nos no Google',
+  'review.text': 'Já é cliente ou recarregou em um dos nossos eletropostos? Conte como foi a sua experiência. Sua opinião nos ajuda a melhorar e orienta outras pessoas.',
+  'review.button': 'Avaliar no Google',
 
   // Contact Section
   'contact.title': 'Pronto para gerar sua',

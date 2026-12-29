@@ -45,6 +45,7 @@ const NewFooter = () => {
                 { id: 'engineering', label: t('engineering.title.energy') },
                 { id: 'technical', label: t('technical.title.specialized') },
                 { id: 'mobility', label: t('mobility.title.electric') },
+                { id: 'charging', label: t('nav.charging') },
                 { id: 'technology', label: t('technology.title.systems') },
                 { id: 'cooperatives', label: t('cooperatives.title.credits') },
               ].map((link) => (
