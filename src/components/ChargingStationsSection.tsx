@@ -31,6 +31,7 @@ const headquarters: Station = {
     { icon: AirVent, labelKey: 'charging.amenity.air' },
     { icon: Toilet, labelKey: 'charging.amenity.restroom' },
     { icon: Droplets, labelKey: 'charging.amenity.water' },
+    { icon: Wifi, labelKey: 'charging.amenity.wifi' },
   ],
 };
 
@@ -126,7 +127,7 @@ const ChargingStationsSection = () => {
             <p className="text-muted-foreground font-light leading-relaxed mb-6">{t('charging.vip.text')}</p>
             <ul className="grid sm:grid-cols-2 gap-3">
               {headquarters.amenities?.map(({ icon: Icon, labelKey }) => (
-                <li key={labelKey} className="flex items-center gap-3 bg-card border border-border/60 rounded-2xl px-4 py-3 text-sm font-medium text-foreground">
+                <li key={labelKey} className="sm:first:col-span-2 flex items-center gap-3 bg-card border border-border/60 rounded-2xl px-4 py-3 text-sm font-medium text-foreground">
                   <Icon className="h-5 w-5 shrink-0 text-accent" strokeWidth={1.5} />
                   {t(labelKey)}
                 </li>
