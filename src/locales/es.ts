@@ -132,6 +132,7 @@ export default {
   'about.title.pioneering': 'Pionerismo',
   'about.title.and': 'y',
   'about.title.trust': 'Confianza',
+  'about.heading': 'Sobre Emersol',
   'about.paragraph1': 'Emersol nació de la visión de que la energía del futuro debería ser accesible, inteligente y sostenible. Con más de dos décadas de sólida experiencia en Ingeniería Eléctrica, nos convertimos en pioneros en la región en energía solar fotovoltaica.',
   'about.paragraph2': 'Nuestro viaje comenzó cuando pocos creían en el potencial de la energía solar en Brasil. Hoy, después de más de 10 años dedicados exclusivamente a esta tecnología, somos referencia en soluciones que van desde sistemas residenciales hasta grandes complejos industriales.',
   'about.paragraph3': 'Lo que nos diferencia es nuestra capacidad de combinar la tradición de la ingeniería eléctrica con las tecnologías más avanzadas, incluyendo Inteligencia Artificial para análisis de rendimiento, garantizando proyectos más eficientes, seguros y rentables.',
@@ -143,6 +144,38 @@ export default {
   'about.mission.title': 'Nuestra Misión',
   'about.mission.text': 'Democratizar el acceso a la energía limpia e inteligente, transformando cada cliente en un productor de energía sostenible, contribuyendo a un futuro más verde y económicamente viable.',
   'about.certification': 'Empresa totalmente legalizada con Ingeniero propio y con Registro en el CREA',
+
+  // CTA Banner
+  'cta.title': '¿Listo para ahorrar con energía solar?',
+  'cta.subtitle': 'Solicite un presupuesto gratuito y sin compromiso.',
+  'cta.button': 'Solicitar Presupuesto',
+
+  // Partners Section
+  'partners.label': 'Socios',
+  'partners.title': 'Trabajamos con las mejores marcas',
+  'partners.tech': 'Fabricantes y Tecnología',
+  'partners.financial': 'Socios Financieros',
+  'partners.credit.card': 'Tarjeta de Crédito',
+
+  // FAQ Section
+  'faq.label': 'Preguntas Frecuentes',
+  'faq.title': 'Preguntas y Respuestas',
+  'faq.q1': '¿Cuánto cuesta instalar energía solar?',
+  'faq.a1': 'La inversión varía según el consumo y el tipo de instalación. Un sistema residencial típico cuesta entre R$ 10.000 y R$ 35.000, con retorno de la inversión en 2 a 5 años. Hay casos por debajo de R$ 10.000 y también sistemas que superan los R$ 35.000. Ofrecemos financiación con condiciones accesibles a través de nuestros socios financieros.',
+  'faq.q2': '¿Cuánto puedo ahorrar en la factura de luz?',
+  'faq.a2': 'El ahorro puede llegar hasta el 95% de la factura de electricidad. El valor exacto depende del dimensionamiento del sistema, de la irradiación solar de la región y de su patrón de consumo.',
+  'faq.q3': '¿Cuál es la vida útil de los paneles solares?',
+  'faq.a3': 'Los paneles fotovoltaicos tienen una vida útil superior a 25 años, con garantía de rendimiento del 80% después de ese período. Los inversores duran en promedio de 10 a 15 años, y ofrecemos servicios de mantenimiento y sustitución.',
+  'faq.q4': '¿El sistema funciona en días nublados o lluviosos?',
+  'faq.a4': '¡Sí! Aunque la generación es menor en días nublados, el sistema sigue produciendo energía. Además, los créditos de energía generados en los días soleados compensan los períodos de menor producción.',
+  'faq.q5': '¿Necesito autorización de la compañía eléctrica?',
+  'faq.a5': 'Sí. Emersol se encarga de todos los trámites ante la compañía eléctrica local, incluyendo el proyecto técnico, la solicitud de acceso y la homologación del sistema.',
+  'faq.q6': '¿Cómo funciona la financiación?',
+  'faq.a6': 'Trabajamos con diversas instituciones financieras, como Santander, BV Financeira, SICOOB, Banco do Brasil, CAIXA, Bradesco y Solfácil. Las condiciones incluyen pago en hasta 120 meses, con cuotas que pueden ser menores que la propia factura de luz.',
+  'faq.q7': '¿Qué mantenimiento requiere el sistema?',
+  'faq.a7': 'El mantenimiento es sencillo: limpieza periódica de los paneles (cada 6 a 12 meses) e inspección del sistema eléctrico. Emersol ofrece planes de mantenimiento preventivo y monitoreo remoto las 24 horas para garantizar el máximo rendimiento.',
+  'faq.q8': '¿Emersol atiende mi región?',
+  'faq.a8': 'Atendemos todo el estado de Goiás y zonas cercanas a Uberlândia, Minas Gerais, con unidades en Itumbiara y Caldas Novas. Póngase en contacto para verificar la disponibilidad en su localidad.',
 
   // Contact Section
   'contact.title': 'Listo para generar su',

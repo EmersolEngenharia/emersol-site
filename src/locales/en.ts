@@ -132,6 +132,7 @@ export default {
   'about.title.pioneering': 'Pioneering',
   'about.title.and': 'and',
   'about.title.trust': 'Trust',
+  'about.heading': 'About Emersol',
   'about.paragraph1': 'Emersol was born from the vision that the energy of the future should be accessible, intelligent and sustainable. With more than two decades of solid experience in Electrical Engineering, we became pioneers in the region in photovoltaic solar energy.',
   'about.paragraph2': 'Our journey began when few believed in the potential of solar energy in Brazil. Today, after more than 10 years dedicated exclusively to this technology, we are a reference in solutions ranging from residential systems to large industrial complexes.',
   'about.paragraph3': 'What sets us apart is our ability to combine the tradition of electrical engineering with the most advanced technologies, including Artificial Intelligence for performance analysis, ensuring more efficient, safe and profitable projects.',
@@ -143,6 +144,38 @@ export default {
   'about.mission.title': 'Our Mission',
   'about.mission.text': 'Democratize access to clean and intelligent energy, transforming each client into a sustainable energy producer, contributing to a greener and economically viable future.',
   'about.certification': 'Fully legalized company with own Engineer and CREA registration',
+
+  // CTA Banner
+  'cta.title': 'Ready to save with solar energy?',
+  'cta.subtitle': 'Request a free, no-obligation quote.',
+  'cta.button': 'Request a Quote',
+
+  // Partners Section
+  'partners.label': 'Partners',
+  'partners.title': 'We work with the best brands',
+  'partners.tech': 'Manufacturers & Technology',
+  'partners.financial': 'Financial Partners',
+  'partners.credit.card': 'Credit Card',
+
+  // FAQ Section
+  'faq.label': 'Frequently Asked Questions',
+  'faq.title': 'Questions & Answers',
+  'faq.q1': 'How much does it cost to install solar energy?',
+  'faq.a1': 'The investment varies with your consumption and the type of installation. A typical residential system costs between R$ 10,000 and R$ 35,000, with a payback period of 2 to 5 years. Some systems cost less than R$ 10,000, and others exceed R$ 35,000. We offer easy financing through our financial partners.',
+  'faq.q2': 'How much can I save on my electricity bill?',
+  'faq.a2': 'Savings can reach up to 95% of your electricity bill. The exact amount depends on the system size, the solar irradiation in your region and your consumption pattern.',
+  'faq.q3': 'What is the lifespan of solar panels?',
+  'faq.a3': 'Photovoltaic panels last more than 25 years, with an 80% performance guarantee after that period. Inverters last 10 to 15 years on average, and we offer maintenance and replacement services.',
+  'faq.q4': 'Does the system work on cloudy or rainy days?',
+  'faq.a4': 'Yes! Although generation is lower on cloudy days, the system keeps producing energy. In addition, the energy credits generated on sunny days offset periods of lower production.',
+  'faq.q5': 'Do I need authorization from the utility company?',
+  'faq.a5': 'Yes. Emersol handles the entire process with the local utility company, including the technical design, the grid connection request and the system approval.',
+  'faq.q6': 'How does financing work?',
+  'faq.a6': 'We work with several financial institutions, such as Santander, BV Financeira, SICOOB, Banco do Brasil, CAIXA, Bradesco and Solfácil. Terms include payment in up to 120 monthly installments, which can be lower than your electricity bill itself.',
+  'faq.q7': 'What maintenance does the system require?',
+  'faq.a7': 'Maintenance is simple: periodic cleaning of the panels (every 6 to 12 months) and inspection of the electrical system. Emersol offers preventive maintenance plans and 24-hour remote monitoring to ensure maximum performance.',
+  'faq.q8': 'Does Emersol serve my region?',
+  'faq.a8': 'We serve the entire state of Goiás and areas near Uberlândia, Minas Gerais, with units in Itumbiara and Caldas Novas. Contact us to check availability in your location.',
 
   // Contact Section
   'contact.title': 'Ready to generate your',

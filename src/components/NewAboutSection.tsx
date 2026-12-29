@@ -93,7 +93,7 @@ const NewAboutSection = () => {
                 {t('about.title.pioneering')} {t('about.title.and')} {t('about.title.trust')}
               </p>
               <h2 className="font-inter font-bold text-3xl md:text-5xl tracking-tight mb-8">
-                Sobre a Emersol
+                {t('about.heading')}
               </h2>
             </div>
 
