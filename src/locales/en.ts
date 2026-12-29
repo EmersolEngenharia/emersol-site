@@ -2,6 +2,7 @@ export default {
   // Header
   'nav.home': 'Home',
   'nav.solutions': 'Solutions',
+  'nav.charging': 'Charging',
   'nav.about': 'About',
   'nav.contact': 'Contact',
   'nav.webmail': 'Webmail',
@@ -94,6 +95,23 @@ export default {
   'mobility.network': 'Network Structurer',
   'mobility.network.desc': 'Not just a supplier, but architect of the future electric network',
 
+  // Charging Stations Section
+  'charging.label': 'Electric vehicle charging',
+  'charging.title': 'Our Charging Stations',
+  'charging.subtitle': 'Fast charging for your electric car in Itumbiara and Caldas Novas.',
+  'charging.open24h': 'Open 24 hours',
+  'charging.directions': 'Get directions',
+  'charging.vip.title': 'Comfort while your car charges',
+  'charging.vip.text': 'At the Emersol headquarters, drivers have an exclusive VIP lounge to relax in while charging.',
+  'charging.amenity.vip': 'VIP lounge for drivers',
+  'charging.amenity.air': 'Air conditioning',
+  'charging.amenity.restroom': 'Restroom',
+  'charging.amenity.water': 'Water',
+  'charging.amenity.store': 'Convenience store',
+  'charging.amenity.restaurant': 'Restaurant',
+  'charging.amenity.wifi': 'Wi-Fi',
+  'charging.app': 'Charging is activated through the NuCharge app, available for iPhone and Android.',
+
   // Technology Section
   'technology.title': 'Technology, Automation',
   'technology.title.systems': 'and Systems',
@@ -176,6 +194,11 @@ export default {
   'faq.a7': 'Maintenance is simple: periodic cleaning of the panels (every 6 to 12 months) and inspection of the electrical system. Emersol offers preventive maintenance plans and 24-hour remote monitoring to ensure maximum performance.',
   'faq.q8': 'Does Emersol serve my region?',
   'faq.a8': 'We serve the entire state of Goiás and areas near Uberlândia, Minas Gerais, with units in Itumbiara and Caldas Novas. Contact us to check availability in your location.',
+
+  // Google Review Section
+  'review.title': 'Review us on Google',
+  'review.text': 'Are you a customer, or have you used one of our charging stations? Tell us about your experience. Your feedback helps us improve and guides other people.',
+  'review.button': 'Write a Google review',
 
   // Contact Section
   'contact.title': 'Ready to generate your',

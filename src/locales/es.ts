@@ -2,6 +2,7 @@ export default {
   // Header
   'nav.home': 'Inicio',
   'nav.solutions': 'Soluciones',
+  'nav.charging': 'Electrolineras',
   'nav.about': 'Acerca de',
   'nav.contact': 'Contacto',
   'nav.webmail': 'Webmail',
@@ -94,6 +95,23 @@ export default {
   'mobility.network': 'Estructurador de Red',
   'mobility.network.desc': 'No solo proveedor, sino arquitecto de la red eléctrica del futuro',
 
+  // Charging Stations Section
+  'charging.label': 'Recarga para vehículos eléctricos',
+  'charging.title': 'Nuestras Electrolineras',
+  'charging.subtitle': 'Recarga rápida para su auto eléctrico en Itumbiara y Caldas Novas.',
+  'charging.open24h': 'Abierto 24 h',
+  'charging.directions': 'Cómo llegar',
+  'charging.vip.title': 'Comodidad mientras su auto se recarga',
+  'charging.vip.text': 'En la sede de Emersol, los conductores tienen una sala VIP exclusiva para descansar durante la recarga.',
+  'charging.amenity.vip': 'Sala VIP para conductores',
+  'charging.amenity.air': 'Aire acondicionado',
+  'charging.amenity.restroom': 'Baño',
+  'charging.amenity.water': 'Agua',
+  'charging.amenity.store': 'Tienda de conveniencia',
+  'charging.amenity.restaurant': 'Restaurante',
+  'charging.amenity.wifi': 'Wi-Fi',
+  'charging.app': 'La recarga se activa con la aplicación NuCharge, disponible para iPhone y Android.',
+
   // Technology Section
   'technology.title': 'Tecnología, Automatización',
   'technology.title.systems': 'y Sistemas',
@@ -176,6 +194,11 @@ export default {
   'faq.a7': 'El mantenimiento es sencillo: limpieza periódica de los paneles (cada 6 a 12 meses) e inspección del sistema eléctrico. Emersol ofrece planes de mantenimiento preventivo y monitoreo remoto las 24 horas para garantizar el máximo rendimiento.',
   'faq.q8': '¿Emersol atiende mi región?',
   'faq.a8': 'Atendemos todo el estado de Goiás y zonas cercanas a Uberlândia, Minas Gerais, con unidades en Itumbiara y Caldas Novas. Póngase en contacto para verificar la disponibilidad en su localidad.',
+
+  // Google Review Section
+  'review.title': 'Evalúenos en Google',
+  'review.text': '¿Ya es cliente o recargó en una de nuestras electrolineras? Cuéntenos su experiencia. Su opinión nos ayuda a mejorar y orienta a otras personas.',
+  'review.button': 'Evaluar en Google',
 
   // Contact Section
   'contact.title': 'Listo para generar su',

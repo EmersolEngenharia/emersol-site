@@ -50,13 +50,14 @@ const NewHeader = () => {
             {[
               { id: 'hero', label: t('nav.home') },
               { id: 'solutions', label: t('nav.solutions') },
+              { id: 'charging', label: t('nav.charging') },
               { id: 'about', label: t('nav.about') },
               { id: 'contact', label: t('nav.contact') },
             ].map((item) => (
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="px-4 py-2 text-sm font-medium text-foreground/70 hover:text-foreground rounded-full transition-all duration-200"
+                className="px-2.5 xl:px-4 py-2 text-sm font-medium whitespace-nowrap text-foreground/70 hover:text-foreground rounded-full transition-all duration-200"
               >
                 {item.label}
               </button>
@@ -136,6 +137,7 @@ const NewHeader = () => {
               {[
                 { id: 'hero', label: t('nav.home') },
                 { id: 'solutions', label: t('nav.solutions') },
+                { id: 'charging', label: t('nav.charging') },
                 { id: 'about', label: t('nav.about') },
                 { id: 'contact', label: t('nav.contact') },
               ].map((item) => (

@@ -2,6 +2,7 @@ export default {
   // Header
   'nav.home': 'Início',
   'nav.solutions': 'Soluções',
+  'nav.charging': 'Eletropostos',
   'nav.about': 'Sobre',
   'nav.contact': 'Contato',
   'nav.webmail': 'Webmail',
@@ -94,6 +95,23 @@ export default {
   'mobility.network': 'Estruturador de Rede',
   'mobility.network.desc': 'Não apenas fornecedor, mas arquiteto da rede elétrica do futuro',
 
+  // Charging Stations Section
+  'charging.label': 'Recarga para veículos elétricos',
+  'charging.title': 'Nossos Eletropostos',
+  'charging.subtitle': 'Recarga rápida para o seu carro elétrico em Itumbiara e Caldas Novas.',
+  'charging.open24h': 'Aberto 24h',
+  'charging.directions': 'Como chegar',
+  'charging.vip.title': 'Conforto enquanto seu carro recarrega',
+  'charging.vip.text': 'Na sede da Emersol, os motoristas têm uma sala VIP exclusiva para descansar durante a recarga.',
+  'charging.amenity.vip': 'Sala VIP para motoristas',
+  'charging.amenity.air': 'Ar-condicionado',
+  'charging.amenity.restroom': 'Banheiro',
+  'charging.amenity.water': 'Água',
+  'charging.amenity.store': 'Loja de conveniência',
+  'charging.amenity.restaurant': 'Restaurante',
+  'charging.amenity.wifi': 'Wi-Fi',
+  'charging.app': 'Recarga liberada pelo aplicativo NuCharge, disponível para iPhone e Android.',
+
   // Technology Section
   'technology.title': 'Tecnologia, Automação',
   'technology.title.systems': 'e Sistemas',
@@ -176,6 +194,11 @@ export default {
   'faq.a7': 'A manutenção é simples: limpeza periódica dos painéis (a cada 6-12 meses) e inspeção do sistema elétrico. A Emersol oferece planos de manutenção preventiva e monitoramento remoto 24h para garantir o máximo desempenho.',
   'faq.q8': 'A Emersol atende minha região?',
   'faq.a8': 'Atendemos todo o estado de Goiás e regiões próximas de Uberlândia/MG, com unidades em Itumbiara e Caldas Novas. Entre em contato para verificar a disponibilidade na sua localidade.',
+
+  // Google Review Section
+  'review.title': 'Avalie-nos no Google',
+  'review.text': 'Já é cliente ou recarregou em um dos nossos eletropostos? Conte como foi a sua experiência. Sua opinião nos ajuda a melhorar e orienta outras pessoas.',
+  'review.button': 'Avaliar no Google',
 
   // Contact Section
   'contact.title': 'Pronto para gerar sua',
