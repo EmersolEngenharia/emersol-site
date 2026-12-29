@@ -25,7 +25,7 @@ const EmersolLogo = ({ className = '', size = 'medium' }: EmersolLogoProps) => {
   if (!mounted) {
     return (
       <img
-        src="/lovable-uploads/346171cb-7f65-42c1-93e8-9ccc997e289a.png"
+        src="/logos/emersol-logo.png"
         alt="Emersol Logo"
         className={`${sizeClasses[size]} ${className} object-contain`}
       />
@@ -45,7 +45,7 @@ const EmersolLogo = ({ className = '', size = 'medium' }: EmersolLogoProps) => {
       className={`${sizeClasses[size]} ${className} object-contain`}
       onError={(e) => {
         // Se a nova logo não existir, usa a antiga como fallback
-        e.currentTarget.src = '/lovable-uploads/346171cb-7f65-42c1-93e8-9ccc997e289a.png';
+        e.currentTarget.src = '/logos/emersol-logo.png';
       }}
     />
   );

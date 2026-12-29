@@ -86,7 +86,7 @@ const HeroSection = () => {
               {/* Main Logo/Visual - Removed glow-effect */}
               <div className="flex items-center justify-center">
                 <img 
-                  src="/lovable-uploads/346171cb-7f65-42c1-93e8-9ccc997e289a.png" 
+                  src="/logos/emersol-logo.png" 
                   alt="Emersol Energy Solutions" 
                   className="w-96 h-96 object-contain animate-float"
                 />

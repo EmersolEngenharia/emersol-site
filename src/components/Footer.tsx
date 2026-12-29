@@ -9,7 +9,7 @@ const Footer = () => {
           <div className="space-y-4">
             <div className="flex items-center space-x-3">
               <img 
-                src="/lovable-uploads/346171cb-7f65-42c1-93e8-9ccc997e289a.png" 
+                src="/logos/emersol-logo.png" 
                 alt="Emersol Logo" 
                 className="h-10 w-10"
               />

@@ -99,7 +99,7 @@
 npm run build
 ```
 
-E publique através da plataforma Lovable ou seu servidor preferido!
+E publique no VPS (Plesk)!
 
 ---
 
